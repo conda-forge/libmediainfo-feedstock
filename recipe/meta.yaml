@@ -1,5 +1,5 @@
 {% set name = "libmediainfo" %}
-{% set version = "26.10" %}
+{% set version = "26.12" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/MediaArea/MediaInfoLib/archive/v{{ version }}.tar.gz
-  sha256: 3985db56d18d504b0852c1485cfa9dbaf2733876058e9b8dc1b1411ebeba225d
+  sha256: c0a8f0525e7c6bfdf6de86016ed3a40eda4fe89f13a5561f50abdd2236380b5d
 
 build:
-  number: 1
+  number: 0
   run_exports:
     - {{ pin_subpackage(name, max_pin="x.x") }}
 
