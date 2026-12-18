@@ -22,8 +22,9 @@ requirements:
     - ninja
     - pkgconf
   host:
+    - brotli
     - libcurl
-    - libzen >=0.4.40
+    - libzen >=0.4.42
     - tinyxml2
     - zlib
 
